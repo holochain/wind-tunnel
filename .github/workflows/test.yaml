@@ -38,7 +38,7 @@ jobs:
           remove-docker-images: "true"
 
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           install_url: https://releases.nixos.org/nix/nix-2.28.3/install
           extra_nix_config: |
@@ -432,7 +432,7 @@ jobs:
 
       - name: Install nix
         if: steps.filter.outputs.any_changed == 'true'
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           install_url: https://releases.nixos.org/nix/nix-2.28.3/install
           extra_nix_config: |
